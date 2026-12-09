@@ -1,4 +1,9 @@
-<h1 align="center">Utanabi <ruby>歌那火<rt>うたなび</rt></ruby></h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/wordmark-dark.png">
+    <img src="assets/wordmark-light.png" alt="Utanabi 歌那火" width="216">
+  </picture>
+</h1>
 
 <p align="center"><strong>Learn Japanese through the songs you love.</strong><br>
 Sing along. Tap a word. Learn it for good.</p>
