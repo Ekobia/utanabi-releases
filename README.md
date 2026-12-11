@@ -11,7 +11,7 @@ Sing along. Tap a word. Learn it for good.</p>
 <p align="center">
   <a href="https://utanabi.com">utanabi.com</a> ·
   <a href="https://www.jpknoll.com/utanabi">About Utanabi</a> ·
-  <a href="https://github.com/JasonPKnoll/utanabi-releases/releases/latest">Latest release</a>
+  <a href="https://github.com/ekobia/utanabi-releases/releases/latest">Latest release</a>
 </p>
 
 <p align="center">
@@ -50,22 +50,22 @@ iPhone.
 
 ## Install
 
-Every [release](https://github.com/JasonPKnoll/utanabi-releases/releases/latest) has Utanabi for each platform, with
+Every [release](https://github.com/ekobia/utanabi-releases/releases/latest) has Utanabi for each platform, with
 the dictionary built in, and each file's SHA-256 beside it. The apps update themselves from Settings › Updates.
 
 - **Windows:** run `Utanabi-<version>-windows-x64-setup.exe`.
 - **Mac:** with Homebrew,
 
   ```sh
-  brew tap jasonpknoll/utanabi
-  brew trust jasonpknoll/utanabi
-  brew install --cask jasonpknoll/utanabi/utanabi
+  brew tap ekobia/utanabi
+  brew trust ekobia/utanabi
+  brew install --cask ekobia/utanabi/utanabi
   ```
 
   or in Terminal,
 
   ```sh
-  curl -fsSL https://github.com/JasonPKnoll/utanabi-releases/releases/latest/download/install.sh | sh
+  curl -fsSL https://github.com/ekobia/utanabi-releases/releases/latest/download/install.sh | sh
   ```
 
   or download `Utanabi-<version>-macos.zip`.
@@ -75,7 +75,7 @@ the dictionary built in, and each file's SHA-256 beside it. The apps update them
 - **Your own server:**
 
   ```sh
-  docker run -p 8080:8080 -v utanabi:/data -e UTANABI_SIGNUP_CODE=choose-a-long-code ghcr.io/jasonpknoll/utanabi
+  docker run -p 8080:8080 -v utanabi:/data -e UTANABI_SIGNUP_CODE=choose-a-long-code ghcr.io/ekobia/utanabi
   ```
 
   or the `utanabi-server` file from the release.
