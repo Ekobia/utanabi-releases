@@ -57,8 +57,6 @@ the dictionary built in, and each file's SHA-256 beside it. The apps update them
 - **Mac:** with Homebrew,
 
   ```sh
-  brew tap ekobia/utanabi
-  brew trust ekobia/utanabi
   brew install --cask ekobia/utanabi/utanabi
   ```
 
